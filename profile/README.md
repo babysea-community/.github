@@ -11,7 +11,6 @@ Authenticate, validate, rate limit, reserve credits, select providers, execute w
 [![BabySea Website](https://custom-icon-badges.demolab.com/badge/visit-website-0D9488?style=for-the-badge&logo=babysea&logoColor=white)](https://babysea.ai)
 [![BabySea Playground](https://custom-icon-badges.demolab.com/badge/try-playground-2563EB?style=for-the-badge&logo=babysea&logoColor=white)](https://us.babysea.ai/playground)
 [![BabySea API](https://custom-icon-badges.demolab.com/badge/explore-api-7C3AED?style=for-the-badge&logo=babysea&logoColor=white)](https://babysea.ai/api-references)
-[![BabySea FAQs](https://custom-icon-badges.demolab.com/badge/see-faqs-DB2777?style=for-the-badge&logo=babysea&logoColor=white)](https://babysea.ai/faq)
 [![BabySea Docs](https://custom-icon-badges.demolab.com/badge/learn-docs-EA580C?style=for-the-badge&logo=babysea&logoColor=white)](https://docs.babysea.ai)
 
 <br />
