@@ -100,29 +100,11 @@ flowchart TB
 
 BabySea open source projects are organized into three categories:
 
-[![BabySea OSS SDK](https://custom-icon-badges.demolab.com/badge/oss-sdk-7C3AED?style=for-the-badge&logo=babysea&logoColor=white)](#babysea-oss-taxonomy)
-[![BabySea OSS Primitive](https://custom-icon-badges.demolab.com/badge/oss-primitive-EA580c?style=for-the-badge&logo=babysea&logoColor=white)](#babysea-oss-taxonomy)
-[![BabySea OSS Starter](https://custom-icon-badges.demolab.com/badge/oss-starter-2563EB?style=for-the-badge&logo=babysea&logoColor=white)](#babysea-oss-taxonomy)
-
 | Category      | Description                                                                                                                                       |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Starter**   | Deployable reference applications that combine product UI, auth, storage, and BabySea execution patterns. Some starters may also include billing. |
 | **SDK**       | Typed developer entry points for creating, tracking, and managing BabySea workloads from application code.                                        |
 | **Primitive** | Reusable infrastructure boundaries extracted from BabySea's execution control plane. Each primitive focuses on one system concern.                |
-| **Starter**   | Deployable reference applications that combine product UI, auth, storage, and BabySea execution patterns. Some starters may also include billing. |
-
-## Status
-
-BabySea OSS projects are published into three status levels:
-
-[![BabySea OSS Status Working](https://custom-icon-badges.demolab.com/badge/oss_status-working-DB2777?style=for-the-badge&logo=babysea&logoColor=white)](#status)
-[![BabySea OSS Status Production](https://custom-icon-badges.demolab.com/badge/oss_status-production-C026D3?style=for-the-badge&logo=babysea&logoColor=white)](#status)
-[![BabySea OSS Status Alpha](https://custom-icon-badges.demolab.com/badge/oss_status-alpha-D97706?style=for-the-badge&logo=babysea&logoColor=white)](#status)
-
-| Status         | Description                                                                                                                                                                          |
-| :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Working**    | Fully implemented and deployable. All documented capabilities function as described. Suitable for personal and small-team use. No breaking-change guarantees between versions.       |
-| **Production** | Working plus a hardened public runtime contract. Validated against a stated infrastructure stack with deterministic behavior, explicit failure modes, and a documented upgrade path. |
-| **Alpha**      | Early-stage implementation. Core structure exists but some capabilities may be incomplete, undocumented, or subject to breaking changes. Not recommended for production deployments. |
 
 ## Portfolio
 
@@ -187,7 +169,7 @@ Full guide: [docs.babysea.ai/quickstart](https://docs.babysea.ai/quickstart)
 | Avoid provider lock-in | Public request contracts and provider-aware execution boundaries. |
 | Run async media safely | Lifecycle states, signed webhooks, structured errors, and cancellation support. |
 | Control cost and reliability | Provider ordering, routing intelligence, failover patterns, and credit-aware primitives. |
-| Operate globally | Regional APIs for US, EU, and APAC workloads. |
+| Operate globally | Regional APIs for US, EU, and JP workloads. |
 
 ## Regions
 
@@ -195,7 +177,7 @@ Full guide: [docs.babysea.ai/quickstart](https://docs.babysea.ai/quickstart)
 | :--- | :--- | :--- |
 | US | [https://us.babysea.ai/playground](https://us.babysea.ai/playground) | `https://api.us.babysea.ai/v1` |
 | EU | [https://eu.babysea.ai/playground](https://eu.babysea.ai/playground) | `https://api.eu.babysea.ai/v1` |
-| APAC | [https://jp.babysea.ai/playground](https://jp.babysea.ai/playground) | `https://api.jp.babysea.ai/v1` |
+| JP | [https://jp.babysea.ai/playground](https://jp.babysea.ai/playground) | `https://api.jp.babysea.ai/v1` |
 
 Choose the region closest to your users, compliance needs, or provider availability.
 
