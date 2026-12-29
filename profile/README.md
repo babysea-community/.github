@@ -2,7 +2,7 @@
 
 <img src="../public/logo.png" width="200" alt="BabySea logo" />
 
-# Unified API for generative media
+# Unified API for Generative Media
 
 One API to run AI image and video generation across inference providers. Failover, credit controls, and full observability built in.
 
@@ -128,7 +128,6 @@ BabySea open source projects are organized into three categories:
 | Project                                                                                   | Status     | Boundary                                                                           |
 | :---------------------------------------------------------------------------------------- | :--------- | :--------------------------------------------------------------------------------- |
 | [BabyChain](https://github.com/babysea-community/babychain)                               | Production | Canvas studio and durable chain API for image and video model workflows.           |
-| [Blazer](https://github.com/babysea-community/blazer)                                     | Production | AI starter-pack powered by Backblaze B2, Genblaze SDK, and GMI Cloud.              |
 | [Generative Media Starter](https://github.com/babysea-community/generative-media-starter) | Working    | Credit-based generative media app with auth, prepaid credits, and private storage. |
 | [Image Gallery Starter](https://github.com/babysea-community/image-gallery-starter)       | Production | Deployable gallery for showcasing generative artworks.                             |
 | [Sherin](https://github.com/babysea-community/sherin)                                     | Production | Private workspace for generative media with own key, domain, and storage.          |
