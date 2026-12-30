@@ -100,11 +100,11 @@ flowchart TB
 
 BabySea open source projects are organized into three categories:
 
-| Category      | Description                                                                                                                                                                                                       |
-| :------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **SDK**       | Typed developer entry points for creating, tracking, and managing BabySea workloads from application code.                                                                                                        |
-| **Primitive** | Reusable infrastructure boundaries extracted from BabySea's execution control plane. Each primitive focuses on one system concern.                                                                                |
-| **Starter**   | Deployable reference applications that combine product UI, auth, storage, and BabySea execution patterns. Some starters include billing. Sherin variants ship model-specific configurations (FLUX, Qwen, Runway). |
+| Category      | Description                                                                                                                                       |
+| :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **SDK**       | Typed developer entry points for creating, tracking, and managing BabySea workloads from application code.                                        |
+| **Primitive** | Reusable infrastructure boundaries extracted from BabySea's execution control plane. Each primitive focuses on one system concern.                |
+| **Starter**   | Deployable reference applications that combine product UI, auth, storage, and BabySea execution patterns. Some starters may also include billing. |
 
 ## Portfolio
 
